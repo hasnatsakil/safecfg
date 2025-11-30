@@ -1,0 +1,10 @@
+```json
+{
+  "files_to_backup": [
+    "/etc/hosts",
+    "~/my_app/settings.conf",
+    "/non/existent/file.log"
+  ],
+  "backup_directory_name": "system_backups"
+}
+```
